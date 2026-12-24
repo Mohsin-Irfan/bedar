@@ -1,0 +1,24 @@
+BEDAR MODEL EVALUATION — 2026-12-21 12:48:36
+======================================================================
+  BEDAR MODEL EVALUATION — 60 labelled emails (32 threats / 28 clean)
+  protocol: held-out 20 never trained on · online logistic regression
+======================================================================
+  ZERO-SHOT (priors)      : 100.0% accuracy  (11/11 threats, 9/9 clean)
+    false positives / negatives: 0 / 0
+  TRAINING (40 cases x 4)  : prequential accuracy per epoch [95.6, 100.0, 100.0, 100.0]
+  AFTER LEARNING (held-out): 100.0% accuracy  (11/11 threats, 9/9 clean)
+    false positives / negatives: 0 / 0
+  DELTA                    : +0.0 pts on unseen mail
+  AVG RESPONSE TIME        : 0.041 ms per email
+  MODEL STATE              : 180 labeled updates · live prequential accuracy 98.9%
+----------------------------------------------------------------------
+  BIGGEST WEIGHT MOVES vs hand-set priors (evidence of real learning):
+    -0.433  ->  -0.733   [trusted-internal-sender]
+    +0.198  ->  0.398   [brand look-alike tokens]
+    +0.165  ->  0.515   [credential-harvest language]
+    +0.112  ->  0.462   [Arabic money-movement]
+    +0.105  ->  0.175   [corroborating-signals]
+    +0.063  ->  0.363   [payload delivery pattern]
+    -0.048  ->  0.302   [urgency + money-movement language]
+    +0.048  ->  0.198   [authority impersonation]
+======================================================================
